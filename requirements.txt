@@ -1,0 +1,7 @@
+numpy==1.26.4
+pillow==13.0.0
+skia-python==144.1
+qrcode==8.2
+scipy==1.15.3
+soundfile==0.14.0
+opencv-python-headless==4.11.0.86

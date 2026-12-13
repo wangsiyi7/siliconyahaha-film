@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f4eb">
+  <title>下一站，兔子洞 · SiliconYahaha</title>
+  <meta name="description" content="从工作台到秦皇岛的海边，和椒盐玉兔搭一趟 72 秒的列车。观看动画短片，探索 Blender 模型与配乐，下载完整制作工程。">
+  <link rel="canonical" href="https://wangsiyi7.github.io/siliconyahaha-film/">
+  <meta property="og:title" content="下一站，兔子洞 · Next Stop, Rabbit Hole">
+  <meta property="og:type" content="video.other">
+  <meta property="og:url" content="https://wangsiyi7.github.io/siliconyahaha-film/">
+  <meta property="og:image" content="https://wangsiyi7.github.io/siliconyahaha-film/images/share.jpg">
+  <meta property="og:image:width" content="1280"><meta property="og:image:height" content="640">
+  <meta property="og:description" content="A 72-second journey from a workbench to the sea. Watch the short and explore its production files.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="images/rabbit.svg">
+  <link rel="preload" href="fonts/display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#feature" data-en="Skip to film">跳至影片</a>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="play" viewBox="0 0 24 24"><path d="M5.5 4.61v14.78a1.6 1.6 0 0 0 2.38 1.4l13.17-7.38a1.61 1.61 0 0 0 0-2.82L7.88 3.21A1.6 1.6 0 0 0 5.5 4.6Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><rect x="5.5" y="2" width="13" height="20" rx="2.5"/><path d="M10 18.5h4"/></symbol>
+    <symbol id="twinkle" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M20 0Q21 19 40 20Q21 21 20 40Q19 21 0 20Q19 19 20 0Z"/></symbol>
+  </svg>
+  <header class="mast wrap" id="top">
+    <a href="#top" class="wordmark"><img src="images/rabbit.svg" width="37" height="40" alt="">SiliconYahaha</a>
+    <nav aria-label="主导航" data-aria-en="Main navigation">
+      <a href="#chapters" data-en="Chapters">分镜</a>
+      <a href="#making" data-en="Process">制作</a>
+      <a href="#downloads" data-en="Downloads">下载</a>
+      <button type="button" id="lang" aria-label="Switch to English">EN</button>
+      <a class="external" href="https://github.com/wangsiyi7/siliconyahaha-film">GitHub <svg><use href="#out"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <section class="wrap" aria-labelledby="film-title" id="feature">
+      <div class="ticket">
+        <div class="slip">
+          <div class="eyebrow"><span><i></i><b data-en="AN OPEN SHORT FILM">开源动画短片</b></span><span>SY—01</span></div>
+          <div class="title-group">
+            <h1 id="film-title"><span>下一站，</span><span>兔子洞</span></h1>
+            <svg class="star one"><use href="#twinkle"/></svg>
+            <svg class="star two"><use href="#twinkle"/></svg>
+            <p lang="en" id="translation">Next Stop, Rabbit Hole</p>
+          </div>
+          <div class="watch">
+            <a class="play" href="media/film.mp4" data-film="feature"><svg><use href="#play"/></svg><span data-en="Play film">播放正片</span><time datetime="PT1M12S">01:12</time></a>
+            <a class="short" href="media/vertical.mp4" data-film="short"><svg><use href="#phone"/></svg><span data-en="30s vertical">竖版 30 秒</span></a>
+          </div>
+        </div>
+        <div class="hero-frame">
+          <a href="media/film.mp4" data-film="feature" class="hero-still" aria-label="播放正片" data-aria-en="Play feature">
+            <img src="images/coast.webp" alt="挎着相机的玉兔坐在海边，自行车靠在身后。" data-alt-en="A scarfed rabbit, camera and bicycle by the sea." width="1920" height="1080" fetchpriority="high">
+          </a>
+          <div class="stills" role="group" aria-label="切换剧照" data-aria-en="Select a still">
+            <button data-still="coast" aria-pressed="true" aria-label="海边" data-aria-en="Seaside"></button>
+            <button data-still="station" aria-pressed="false" aria-label="车站" data-aria-en="Station"></button>
+            <button data-still="desk" aria-pressed="false" aria-label="工作台" data-aria-en="Workbench"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="chapters" class="wrap chapter-section" aria-labelledby="reel-heading">
+      <div class="section-head">
+        <h2 id="reel-heading"><span data-en="Chapter reel">分镜选映</span><em>13</em></h2>
+        <div class="paging">
+          <button class="prev" aria-label="上一组分镜" data-aria-en="Previous chapters" disabled><svg><use href="#next"/></svg></button>
+          <button class="forward" aria-label="下一组分镜" data-aria-en="Next chapters"><svg><use href="#next"/></svg></button>
+        </div>
+      </div>
+      <ol class="reel">
+          <li><a href="media/film.mp4#t=0" data-film="feature" data-start="0" class="shot">
+            <div><img width="512" height="288" src="stills/01.webp" alt="" /><span>00:00</span></div>
+            <b data-en="The workbench">玉兔的工作台</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=4" data-film="feature" data-start="4" class="shot">
+            <div><img width="512" height="288" src="stills/02.webp" alt="" /><span>00:04</span></div>
+            <b data-en="Tap to set out">点一下，出发</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=8" data-film="feature" data-start="8" class="shot">
+            <div><img width="512" height="288" src="stills/04.webp" alt="" /><span>00:08</span></div>
+            <b data-en="Rabbit Hole">下一站，兔子洞</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=18" data-film="feature" data-start="18" class="shot">
+            <div><img width="512" height="288" src="stills/06.webp" alt="" /><span>00:18</span></div>
+            <b data-en="Rabbit Reader">兔子阅读器</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=26" data-film="feature" data-start="26" class="shot">
+            <div><img width="512" height="288" src="stills/07.webp" alt="" /><span>00:26</span></div>
+            <b data-en="ClawSwitch">ClawSwitch</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=30" data-film="feature" data-start="30" class="shot">
+            <div><img width="512" height="288" src="stills/08.webp" alt="" /><span>00:30</span></div>
+            <b data-en="ScanBot">扫码枪助手</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=34" data-film="feature" data-start="34" class="shot">
+            <div><img width="512" height="288" src="stills/09.webp" alt="" loading="lazy" /><span>00:34</span></div>
+            <b data-en="GPTs Top 100">GPTs Top 100</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=40" data-film="feature" data-start="40" class="shot">
+            <div><img width="512" height="288" src="stills/10.webp" alt="" loading="lazy" /><span>00:40</span></div>
+            <b data-en="Rabbit Rankings">兔子榜单</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=43" data-film="feature" data-start="43" class="shot">
+            <div><img width="512" height="288" src="stills/11.webp" alt="" loading="lazy" /><span>00:43</span></div>
+            <b data-en="Rabbit Calendar">兔子日历</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=46" data-film="feature" data-start="46" class="shot">
+            <div><img width="512" height="288" src="stills/12.webp" alt="" loading="lazy" /><span>00:46</span></div>
+            <b data-en="AGI Happy Planet">AGI 快乐星球</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=50" data-film="feature" data-start="50" class="shot">
+            <div><img width="512" height="288" src="stills/14.webp" alt="" loading="lazy" /><span>00:50</span></div>
+            <b data-en="A seaside postcard">秦皇岛的明信片</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=58" data-film="feature" data-start="58" class="shot">
+            <div><img width="512" height="288" src="stills/15.webp" alt="" loading="lazy" /><span>00:58</span></div>
+            <b data-en="By the sea">去海边找找</b>
+          </a></li>
+          <li><a href="media/film.mp4#t=66" data-film="feature" data-start="66" class="shot">
+            <div><img width="512" height="288" src="stills/16.webp" alt="" loading="lazy" /><span>01:06</span></div>
+            <b data-en="Life goes on">生活不止，AI 不停</b>
+          </a></li>
+      </ol>
+    </section>
+    <section id="making" class="studio" aria-labelledby="process-title">
+      <div class="wrap workshop">
+        <div class="about">
+          <p class="rubric"><svg><use href="#twinkle"/></svg>BLENDER &nbsp; / &nbsp; FRAME 056</p>
+          <h2 id="process-title" data-en="Before the colors">上色之前</h2>
+          <p class="intro" data-en="A red scarf, a pocket camera and a train ticket. Drag the line across the same frame to see how a collection of shapes becomes a little traveler.">围巾、相机和一张车票，装下了玉兔的旅行。拖动分界线，看同一帧里的模型怎样变成银幕上的小旅客。</p>
+          <div class="modes" role="group" aria-label="对比图层" data-aria-en="Comparison layer">
+            <button type="button" data-layer="porcelain" aria-pressed="true" data-en="Clay">白模</button>
+            <button type="button" data-layer="wireproof" aria-pressed="false" data-en="Mesh">网格</button>
+          </div>
+          <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/renders/loop.blend" class="line-link"><span data-en="Explore the Blender scene">查看 Blender 场景</span><svg><use href="#out"/></svg></a>
+        </div>
+        <div class="compare">
+          <div class="model base"><img src="images/color.webp" width="1000" height="1000" loading="lazy" alt="玉兔三维成片" data-alt-en="Finished rabbit render"></div>
+          <div class="model overlay"><img src="images/porcelain.webp" width="1000" height="1000" loading="lazy" alt=""></div>
+          <span class="compare-line" aria-hidden="true"><span><svg viewBox="0 0 28 22"><path d="m8 6-5 5 5 5M20 6l5 5-5 5"/></svg></span></span>
+          <input type="range" id="wipe" min="0" max="100" step="1" value="47" aria-label="拖动对比模型与成片" data-aria-en="Reveal more or less of the model">
+        </div>
+      </div>
+    </section>
+    <section class="wrap listening" aria-labelledby="music-title">
+      <div class="album"><img width="512" height="288" src="stills/15.webp" alt="" loading="lazy"></div>
+      <div class="music">
+        <div class="kicker" data-en="ORIGINAL SCORE  /  D MAJOR  /  120 BPM">原创配乐 &nbsp; / &nbsp; D 大调 &nbsp; / &nbsp; 120 BPM</div>
+        <h2 id="music-title" data-en="A Ticket to the Sea">一张去海边的票</h2>
+        <div class="deck">
+          <button id="listen" aria-label="播放配乐" data-aria-en="Play score"><svg><use href="#play"/></svg></button>
+          <div class="audio-range"><div id="wave" aria-hidden="true"></div><input id="scrub" type="range" min="0" max="72" step="0.1" value="0" aria-label="配乐播放位置" data-aria-en="Score playback position"></div>
+          <output id="clock" for="scrub">00:00 / 01:12</output>
+          <a href="media/score.m4a" download="A-Ticket-to-the-Sea.m4a" aria-label="下载配乐" data-aria-en="Download score"><svg><use href="#download"/></svg></a>
+        </div>
+        <audio preload="none" src="media/score.m4a"></audio>
+      </div>
+    </section>
+    <section class="wrap download" aria-labelledby="dl-title" id="downloads">
+      <div class="section-head">
+        <h2 id="dl-title" data-en="Downloads">下载与再创作</h2>
+        <a class="line-link" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.0"><span data-en="Release notes">版本说明</span><svg><use href="#out"/></svg></a>
+      </div>
+      <ul>
+        <li><a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Mandarin.mp4"><span class="dl-number">01</span><strong data-en="Mandarin master">完整横版</strong><span class="format">1080p · 01:12</span><span class="size">63.8 MB</span><svg aria-hidden="true"><use href="#download"/></svg></a></li>
+        <li><a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Short.mp4"><span class="dl-number">02</span><strong data-en="Portrait cut">竖屏短片</strong><span class="format">9:16 · 00:30</span><span class="size">24.1 MB</span><svg aria-hidden="true"><use href="#download"/></svg></a></li>
+        <li><a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Music.mp4"><span class="dl-number">03</span><strong data-en="Music & effects">无旁白版</strong><span class="format">1080p · 01:12</span><span class="size">63.0 MB</span><svg aria-hidden="true"><use href="#download"/></svg></a></li>
+        <li><a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Chapters.mp4"><span class="dl-number">04</span><strong data-en="Two audio tracks">双音轨章节版</strong><span class="format">13 chapters · 中文 / EN</span><span class="size">65.1 MB</span><svg aria-hidden="true"><use href="#download"/></svg></a></li>
+        <li><a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Website.zip"><span class="dl-number">05</span><strong data-en="Web assets">网站素材包</strong><span class="format">WebM · MP4 · VTT</span><span class="size">21.3 MB</span><svg aria-hidden="true"><use href="#download"/></svg></a></li>
+        <li><a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Delivery.zip"><span class="dl-number">06</span><strong data-en="Screening kit">成片与海报合集</strong><span class="format">MP4 · PNG · SRT</span><span class="size">181.9 MB</span><svg aria-hidden="true"><use href="#download"/></svg></a></li>
+        <li><a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Edit.zip"><span class="dl-number">07</span><strong data-en="Editable timeline">剪辑工程</strong><span class="format">Blender 4.5 · WAV</span><span class="size">109.7 MB</span><svg aria-hidden="true"><use href="#download"/></svg></a></li>
+        <li><a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Source.zip"><span class="dl-number">08</span><strong data-en="Production archive">制作源文件</strong><span class="format">Blender · Python · MKV</span><span class="size">444.7 MB</span><svg aria-hidden="true"><use href="#download"/></svg></a></li>
+      </ul>
+      <p class="download-note" data-en="The Blender edit includes five tracks. The production archive adds the 3D scenes, original renders, instrument samples and scripts.">剪辑工程含五轨时间线。制作源文件另含三维场景、渲染镜头、乐器采样和脚本。</p>
+    </section>
+  </main>
+  <footer><div class="wrap">
+    <a href="https://siliconyahaha.com/" class="wordmark"><img src="images/rabbit.svg" width="33" height="36" alt="">SiliconYahaha<svg><use href="#out"/></svg></a>
+    <nav aria-label="相关链接" data-aria-en="Related links"><a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/RIGHTS.md" data-en="Credits & licenses">署名与许可</a><a href="https://github.com/wangsiyi7/siliconyahaha-film" data-en="Source on GitHub">GitHub 源码</a><a href="#top" aria-label="返回顶部" data-aria-en="Back to top"><svg><use href="#next"/></svg></a></nav>
+  </div></footer>
+  <dialog id="theater" aria-labelledby="playing">
+    <div class="screen">
+      <div class="screen-bar"><span id="playing">下一站，兔子洞</span>
+        <div class="captions" role="group" aria-label="字幕" data-aria-en="Subtitles">
+          <button data-track="0" aria-pressed="true">中文</button>
+          <button data-track="1" aria-pressed="false">EN</button>
+          <button data-track="-1" aria-pressed="false" data-en="Off">关</button>
+        </div>
+        <button id="dismiss" aria-label="关闭播放器" data-aria-en="Close video" autofocus><svg><use href="#close"/></svg></button>
+      </div>
+      <video id="landscape" playsinline controls preload="none" poster="images/cover.webp" width="1280" height="720">
+        <source src="media/film.mp4" type="video/mp4">
+        <track kind="captions" src="media/film.zh-CN.vtt" srclang="zh-CN" label="中文" default>
+        <track kind="subtitles" src="media/film.en.vtt" srclang="en" label="English">
+        <track kind="chapters" src="media/film.chapters.vtt" srclang="zh-CN" label="章节">
+      </video>
+      <video id="portrait" playsinline controls preload="none" poster="images/vertical.webp" width="720" height="1280" src="media/vertical.mp4" hidden></video>
+      <p id="play-error" hidden><a href="media/film.mp4" data-en="Open the video directly">直接打开视频</a></p>
+    </div>
+  </dialog>
+</body>
+</html>

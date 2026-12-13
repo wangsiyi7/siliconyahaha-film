@@ -1,0 +1,19 @@
+* text=auto eol=lf
+*.blend binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.mp4 binary
+*.webm binary
+*.m4a binary
+*.wav binary
+*.mp3 binary
+*.woff2 binary
+*.ttf binary
+*.vtt text eol=lf
+*.srt text eol=lf
+docs/images/* linguist-generated
+docs/stills/* linguist-generated
+docs/media/* linguist-generated
+assets/* linguist-generated
+renders/plates/*.json linguist-generated

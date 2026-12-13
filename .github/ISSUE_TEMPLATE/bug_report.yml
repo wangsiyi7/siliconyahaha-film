@@ -1,0 +1,38 @@
+name: "问题反馈 · Bug report"
+description: "影片、播放页或制作工程的问题 / Film, site or production issue"
+title: "[Bug] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: "范围 / Area"
+      options:
+        - "放映室 / Screening room"
+        - "影片与字幕 / Film and subtitles"
+        - "音频 / Sound"
+        - "Blender / Editing or scenes"
+        - "合成与打包 / Build or archives"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "版本、画幅和时间点 / Edition and timecode"
+      placeholder: "v1.0.0 · 16:9 · 00:34"
+  - type: textarea
+    id: result
+    attributes:
+      label: "遇到的问题与预期效果 / Observed and expected behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "复现步骤 / How to reproduce"
+      description: "可附去除个人信息后的静帧或日志。Remove private data from screenshots or logs."
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: "系统、浏览器或制作软件版本 / Environment"
