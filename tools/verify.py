@@ -135,6 +135,7 @@ def check_site():
         "RIGHTS.md",
         "CONTRIBUTING.md",
         "edit/README.md",
+        "release/README.md",
     ]:
         name = ROOT / doc
         raw = text(name)
@@ -190,7 +191,7 @@ def check_production(page):
     check(all(re.fullmatch("[a-f0-9]{64}", v) for v in entries.values()), "Invalid SHA-256")
     links = {url.removeprefix(DOWNLOAD) for url in page.links if url.startswith(DOWNLOAD)}
     check(len(links) == 8 and links.issubset(entries), "Check download links")
-    for path in ["README.md", "README.en.md", "PRODUCTION.md"]:
+    for path in ["README.md", "README.en.md", "PRODUCTION.md", "release/README.md"]:
         files = set(re.findall(re.escape(DOWNLOAD) + r"([A-Za-z0-9.-]+)", text(ROOT / path)))
         check(files.issubset(entries) and files, "Bad release link in " + path)
     check(

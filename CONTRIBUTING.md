@@ -15,6 +15,8 @@ python tools/verify.py
 node --check docs/app.js
 ```
 
+本地运行上述命令即可完成提交前的检查。启用 GitHub Actions 的仓库还可从 Actions → Verify film → Run workflow 手动运行同一套检查，也可以在自己的工作流中调用它。
+
 第一项检查使用 Python 标准库。如果 FFprobe 已在 PATH 中，它还会读取媒体参数。使用 `python tools/verify.py --media` 可以强制要求 FFprobe。
 
 - **字幕**  同步核对中英文、原始时间点与成片，更新相关 SRT 和 VTT。
@@ -28,4 +30,4 @@ node --check docs/app.js
 
 Open an issue with the edition, timestamp, expected result and a minimal way to reproduce the problem. For web issues add browser, viewport and input method. Keep changes focused. Include a before-and-after still for animated work. State the license and origin of new assets.
 
-Run the checks above. Test keyboard navigation, narrow screens, reduced motion and subtitles when touching the player. Keep caches, credentials, machine paths, private recordings and release archives out of Git. Contributions follow [the licensing guide](RIGHTS.md).
+Run the checks above locally, or use the manual **Verify film** workflow where GitHub Actions is available. Test keyboard navigation, narrow screens, reduced motion and subtitles when touching the player. Keep caches, credentials, machine paths, private recordings and release archives out of Git. Contributions follow [the licensing guide](RIGHTS.md).
