@@ -3,8 +3,38 @@
 from design import *
 
 
+# The opening negative used cubic filtering for full-size 3D camera plates.
+# Keep it even at 1:1, so the edge response matches the theatrical master.
+def camera_plate(d, name, frame):
+    image = plate(name, frame)
+    area = rect(0, 0, image.width(), image.height())
+    d.c.drawImageRect(image, area, area, sampling, sk.Paint(AntiAlias=True))
+
+
+# The paper was printed with straight alpha, including inside the tilted ticket.
+# Filtering premultiplied grain here changes the result at low opacity.
+@lru_cache(maxsize=1)
+def paper_grain():
+    g = np.random.default_rng(88)
+    a = g.standard_normal((H, W), dtype="float32")
+    b = g.standard_normal((H // 3, W // 3), dtype="float32")
+    c = a * 2.74 + b.repeat(3, 0).repeat(3, 1) * 1.52
+    rgba = np.empty((H, W, 4), np.uint8)
+    rgba[:, :, :3] = np.where(c[:, :, None] > 0, 255, 0)
+    rgba[:, :, 3] = np.abs(c).clip(0, 22).astype(np.uint8)
+    return sk.Image.fromarray(
+        rgba,
+        colorType=sk.ColorType.kRGBA_8888_ColorType,
+        alphaType=sk.AlphaType.kUnpremul_AlphaType,
+    )
+
+
+def print_grain(d, a=1):
+    d.c.drawImage(paper_grain(), 0, 0, fast_sampling, sk.Paint(Alphaf=a))
+
+
 def workbench(d, t):
-    d.im(plate("workbench", 1 + round(t * FPS)), 0, 0)
+    camera_plate(d, "workbench", 1 + round(t * FPS))
     # The first beat belongs to the blinking eyes. Ink greetings follow the waving paw.
     for idx, (at, x, y, l, ang) in enumerate(
         [(1.37, 1380, 491, 85, -34), (1.459, 1411, 533, 99, -9), (1.545, 1416, 573, 73, 16)]
@@ -59,7 +89,7 @@ def pick(d, t):
 
 
 def railmap(d, t, col1="1b443b", col2="0e302b", light=False):
-    wash(d, col1, col2)
+    fill(d, lin_grad(0, 0, W, H, [col1, col2]))
     line = "fbecbb" if not light else "317459"
     with d.trans(960 - 88 * (t % 20), 534, rot=-8):
         for i in range(-18, 31):
@@ -136,7 +166,7 @@ def ticket(d, t):
                 d.ln(1278, 130 + i * 27, 1620, 130 + i * 27, "dfae79", 1.8, 0.46)
             ringmark(d, 1449, 224, 116, RED, t, 9.196)
             with d.trans(0, 0, 0.978):
-                grain(d, 0.91)
+                print_grain(d, 0.91)
             d.c.restore()
         for ix in range(9):
             th = tau * ix / 9
@@ -177,12 +207,12 @@ def next_stop(d, t):
         if r > 1:
             d.c.save()
             aperture(d, x, y, r - 1)
-            d.im(plate("station", 1), 0, 0)
+            camera_plate(d, "station", 1)
             d.c.restore()
 
 
 def station_shot(d, t):
-    d.im(plate("station", 1 + round((t - 10) * 24)), 0, 0)
+    camera_plate(d, "station", 1 + round((t - 10) * 24))
     spark(d, 1621, 476, t, 14.542, 21, WHITE, 0.79)
     spark(d, 1584, 431, t, 14.718, 13, WHITE, 0.664)
 
@@ -221,7 +251,7 @@ def arrivals(d, t):
             d.ln(-351, 245, 351, 245, PINE, 2, 0.31)
             label(d, "SILICONYAHAHA   /   RABBIT HOLE", -342, 296, 24, PINE, "code", track=3)
     ringmark(d, 989, 744, 122, RED, t, 17.174, txt="已到站", rot=-9.5)
-    grain(d)
+    print_grain(d)
 
 
 def opening(d, t):

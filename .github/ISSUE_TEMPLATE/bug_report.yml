@@ -18,7 +18,7 @@ body:
     id: version
     attributes:
       label: "版本、画幅和时间点 / Edition and timecode"
-      placeholder: "v1.0.0 · 16:9 · 00:34"
+      placeholder: "v1.0.1 · 16:9 · 00:34"
   - type: textarea
     id: result
     attributes:

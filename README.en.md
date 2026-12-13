@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://wangsiyi7.github.io/siliconyahaha-film/?lang=en#watch"><b>▶︎ Watch the film</b></a> &nbsp;·&nbsp; <a href="https://wangsiyi7.github.io/siliconyahaha-film/?lang=en#short">Vertical cut</a> &nbsp;·&nbsp; <a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.0">Downloads</a> &nbsp;·&nbsp; <a href="PRODUCTION.md#english-quick-start">Production guide</a> &nbsp;·&nbsp; <a href="README.md">中文</a>
+  <a href="https://wangsiyi7.github.io/siliconyahaha-film/?lang=en#watch"><b>▶︎ Watch the film</b></a> &nbsp;·&nbsp; <a href="https://wangsiyi7.github.io/siliconyahaha-film/?lang=en#short">Vertical cut</a> &nbsp;·&nbsp; <a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1">Downloads</a> &nbsp;·&nbsp; <a href="PRODUCTION.md#english-quick-start">Production guide</a> &nbsp;·&nbsp; <a href="README.md">中文</a>
 </p>
 
 **Where do you go when you click the rabbit?**
@@ -50,15 +50,15 @@ Select a time to open the film at that chapter.
 
 | For | Download | MB |
 | :--- | :--- | ---: |
-| Offline, two audio tracks, two subtitles and 13 chapters | [Chapter edition](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Chapters.mp4) | 65.1 |
-| Screening copy with Mandarin and Chinese captions | [Screening copy](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Mandarin.mp4) | 63.8 |
-| Dubbing over the music and effects | [No narration](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Music.mp4) | 63.0 |
-| Mobile, 1080 × 1920 | [30-second vertical cut](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Short.mp4) | 24.1 |
-| Re-editing, 16 picture strips on a five-channel timeline | [Timeline and media](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Edit.zip) | 109.7 |
-| Animation, compositing, score and sound design | [Production archive](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Source.zip) | 444.7 |
-| Embedding and transparent loops | [Website assets](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Website.zip) | 21.3 |
+| Offline, two audio tracks, two subtitles and 13 chapters | [Chapter edition](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4) | 65.1 |
+| Screening copy with Mandarin and Chinese captions | [Screening copy](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4) | 63.8 |
+| Dubbing over the music and effects | [No narration](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Music.mp4) | 63.0 |
+| Mobile, 1080 × 1920 | [30-second vertical cut](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Short.mp4) | 24.1 |
+| Re-editing, 16 picture strips on a five-channel timeline | [Timeline and media](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip) | 109.7 |
+| Animation, compositing, score and sound design | [Production archive](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip) | 444.7 |
+| Embedding and transparent loops | [Website assets](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip) | 21.3 |
 
-[Screening kit](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Delivery.zip) &nbsp;·&nbsp; [16-shot contact sheet](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Frames.jpg) &nbsp;·&nbsp; [Score M4A](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Score.m4a) &nbsp;·&nbsp; [SHA-256](release/SHA256SUMS.txt) &nbsp;·&nbsp; [Verify a download](release/README.md)
+[Screening kit](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Delivery.zip) &nbsp;·&nbsp; [16-shot contact sheet](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Frames.jpg) &nbsp;·&nbsp; [Score M4A](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Score.m4a) &nbsp;·&nbsp; [SHA-256](release/SHA256SUMS.txt) &nbsp;·&nbsp; [Verify a download](release/README.md)
 
 > **Use the production archive to recompose the film.** GitHub’s automatic source downloads contain the Git snapshot. The production archive adds rendered plates, recorded sound, instrument samples and fonts for offline compositing.
 
@@ -74,7 +74,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 Open the [local player](http://127.0.0.1:8000/?lang=en). To work in the clone, use `python tools/restore.py PATH_TO_ZIP` with either the edit or production archive. The tool checks the SHA-256 and preserves existing files.
 
-[Production guide](PRODUCTION.md#english-quick-start) &nbsp;·&nbsp; [Edit guide](edit/README.md#english) &nbsp;·&nbsp; [Contributing](CONTRIBUTING.md)
+[Production guide](PRODUCTION.md#english-quick-start) &nbsp;·&nbsp; [Edit guide](edit/README.md#english) &nbsp;·&nbsp; [Check frames](tools/verify_frames.py) &nbsp;·&nbsp; [Contributing](CONTRIBUTING.md)
 
 ## Credits and licensing
 

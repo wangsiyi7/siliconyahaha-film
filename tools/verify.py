@@ -15,7 +15,7 @@ from urllib.parse import urlsplit, unquote
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "docs"
 MEDIA = SITE / "media"
-DOWNLOAD = "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/"
+DOWNLOAD = "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/"
 TIMECODE = r"(\d{2}:\d{2}:\d{2}[.,]\d{3})"
 
 

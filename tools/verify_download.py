@@ -1,4 +1,4 @@
-"""Verify a named release download or a directory with the full v1.0.0 set."""
+"""Verify a named release download or a directory with the full v1.0.1 set."""
 
 import argparse
 import hashlib
@@ -27,7 +27,7 @@ def digest(src, expected, label):
 
 def verify(path, known):
     if path.name not in known:
-        raise ValueError(f"No v1.0.0 record for {path.name}. Keep the original filename.")
+        raise ValueError(f"No v1.0.1 record for {path.name}. Keep the original filename.")
     with path.open("rb") as src:
         digest(src, known[path.name], path.name)
         if path.suffix != ".zip":

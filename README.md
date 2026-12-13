@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://wangsiyi7.github.io/siliconyahaha-film/#watch"><b>▶︎ 播放正片</b></a> &nbsp;·&nbsp; <a href="https://wangsiyi7.github.io/siliconyahaha-film/#short">30 秒竖版</a> &nbsp;·&nbsp; <a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.0">下载与工程</a> &nbsp;·&nbsp; <a href="PRODUCTION.md">制作手册</a> &nbsp;·&nbsp; <a href="README.en.md">English</a>
+  <a href="https://wangsiyi7.github.io/siliconyahaha-film/#watch"><b>▶︎ 播放正片</b></a> &nbsp;·&nbsp; <a href="https://wangsiyi7.github.io/siliconyahaha-film/#short">30 秒竖版</a> &nbsp;·&nbsp; <a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1">下载与工程</a> &nbsp;·&nbsp; <a href="PRODUCTION.md">制作手册</a> &nbsp;·&nbsp; <a href="README.en.md">English</a>
 </p>
 
 **点一下网页里的兔子，会去哪里？**
@@ -50,15 +50,15 @@
 
 | 用途 | 下载 | MB |
 | :--- | :--- | ---: |
-| 离线观看，切换旁白、字幕与 13 个章节 | [双音轨章节版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Chapters.mp4) | 65.1 |
-| 直接放映，普通话与中文字幕 | [横版正片](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Mandarin.mp4) | 63.8 |
-| 重新配音，保留音乐与音效 | [无旁白版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Music.mp4) | 63.0 |
-| 手机分享，1080 × 1920 | [30 秒竖版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Short.mp4) | 24.1 |
-| 重新剪辑，16 段画面与五条轨道 | [Blender 剪辑包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Edit.zip) | 109.7 |
-| 重做动画、合成、配乐与音效 | [完整制作包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Source.zip) | 444.7 |
-| 网页嵌入，含透明循环动画 | [网站素材包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Website.zip) | 21.3 |
+| 离线观看，切换旁白、字幕与 13 个章节 | [双音轨章节版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4) | 65.1 |
+| 直接放映，普通话与中文字幕 | [横版正片](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4) | 63.8 |
+| 重新配音，保留音乐与音效 | [无旁白版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Music.mp4) | 63.0 |
+| 手机分享，1080 × 1920 | [30 秒竖版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Short.mp4) | 24.1 |
+| 重新剪辑，16 段画面与五条轨道 | [Blender 剪辑包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip) | 109.7 |
+| 重做动画、合成、配乐与音效 | [完整制作包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip) | 444.7 |
+| 网页嵌入，含透明循环动画 | [网站素材包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip) | 21.3 |
 
-[放映与海报合集](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Delivery.zip) &nbsp;·&nbsp; [16 格分镜表](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Frames.jpg) &nbsp;·&nbsp; [原声 M4A](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Score.m4a) &nbsp;·&nbsp; [SHA-256](release/SHA256SUMS.txt) &nbsp;·&nbsp; [下载校验](release/README.md)
+[放映与海报合集](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Delivery.zip) &nbsp;·&nbsp; [16 格分镜表](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Frames.jpg) &nbsp;·&nbsp; [原声 M4A](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Score.m4a) &nbsp;·&nbsp; [SHA-256](release/SHA256SUMS.txt) &nbsp;·&nbsp; [下载校验](release/README.md)
 
 > **要重新合成整片，请选上面的「完整制作包」。** GitHub 自动生成的 Source code 只包含仓库快照。制作包另含十组渲染素材、录音、乐器采样与字体，可以离线合成。
 
@@ -74,7 +74,7 @@ python -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 打开 [本地放映室](http://127.0.0.1:8000/)。要在仓库内开发，可运行 `python tools/restore.py PATH_TO_ZIP` 恢复制作或剪辑素材。脚本会核对下载包的 SHA-256 并保留现有文件。
 
-[从第一帧开始制作](PRODUCTION.md) &nbsp;·&nbsp; [五轨剪辑指南](edit/README.md) &nbsp;·&nbsp; [参与贡献](CONTRIBUTING.md)
+[从第一帧开始制作](PRODUCTION.md) &nbsp;·&nbsp; [五轨剪辑指南](edit/README.md) &nbsp;·&nbsp; [核对画面](PRODUCTION.md#核对画面) &nbsp;·&nbsp; [参与贡献](CONTRIBUTING.md)
 
 ## 许可与致谢
 

@@ -2,16 +2,16 @@
 
 一张车票在键盘旁打印出来。兔子带上相机，接下来的 72 秒里，网页中的工具变成了旅途中的道具。这份手册从成片往回走，带你找到每个镜头、声音和时间点。
 
-[正片](https://wangsiyi7.github.io/siliconyahaha-film/#watch) · [下载中心](https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.0) · [许可](RIGHTS.md) · [English quick start](#english-quick-start)
+[正片](https://wangsiyi7.github.io/siliconyahaha-film/#watch) · [下载中心](https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1) · [许可](RIGHTS.md) · [English quick start](#english-quick-start)
 
 ## 选择起点
 
 | 目标 | 需要的文件 | 从这里开始 |
 | --- | --- | --- |
 | 看电影、改展示页 | [Git 仓库](https://github.com/wangsiyi7/siliconyahaha-film) | 在仓库根目录运行 `python -m http.server 8000 --bind 127.0.0.1 --directory docs`，打开 [localhost](http://127.0.0.1:8000/)。静态页面没有构建步骤。 |
-| 重新剪片、换旁白 | [SiliconYahaha-Edit.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Edit.zip) | 解压并用 Blender 4.5 LTS 打开 `SiliconYahaha.blend`。让 `media` 与它保持同级。[五轨说明](https://github.com/wangsiyi7/siliconyahaha-film/tree/main/edit) |
+| 重新剪片、换旁白 | [SiliconYahaha-Edit.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip) | 解压并用 Blender 4.5 LTS 打开 `SiliconYahaha.blend`。让 `media` 与它保持同级。[五轨说明](https://github.com/wangsiyi7/siliconyahaha-film/tree/main/edit) |
 | 修改三维场景 | [renders 目录](https://github.com/wangsiyi7/siliconyahaha-film/tree/main/renders) | 贴图已打包进场景。在 Blender 中打开 `loop.blend`，跳到第 56 帧，与[制作展示](https://wangsiyi7.github.io/siliconyahaha-film/#making)对照。 |
-| 合成整部影片、改动画或音乐 | [SiliconYahaha-Source.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Source.zip) | 将整包解压到独立的目录，在包含 `requirements.txt` 的目录里执行下文命令。十组镜头和混音都已备好，可在本机 CPU 合成。 |
+| 合成整部影片、改动画或音乐 | [SiliconYahaha-Source.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip) | 将整包解压到独立的目录，在包含 `requirements.txt` 的目录里执行下文命令。十组镜头和混音都已备好，可在本机 CPU 合成。 |
 
 Git 历史收录源代码、小型素材、已打包的场景和网页。GitHub 自动提供的 `Source code (zip)` 是仓库快照。完整制作包另含渲染素材、采样、分轨、配音和字体。要在克隆的仓库内继续开发，请用 `python tools/restore.py PATH_TO_ZIP` 从制作包或剪辑包恢复大文件。该命令先校对版本指纹，只补缺少的媒体，遇到同名异内容文件会停止。
 
@@ -77,6 +77,19 @@ python -B -s source/qc.py Mandarin Music Short covers
 - `portable.py` 复用已编码的视频，封装两条音轨、两种字幕与 13 个章节，生成工程根目录下的 `SiliconYahaha-Chapters.mp4`。需要使用支持音轨和章节切换的播放器。
 - `preview/quality` 存放质量报告。[qc.py](source/qc.py) 检查帧数、黑帧、音频和片尾二维码。若改变网址或移除二维码，请连同测试预期一起修改。
 
+## 核对画面
+
+首发成片的前 18 秒使用 Mitchell 三次采样及未预乘的透明纸纹。v1.0.1 恢复了这两处开场处理，保留首发成片的所有镜头、声音与剪辑点。可以只重做第 0 段，再重新封装横版。
+
+```sh
+python -B -s source/finish.py 0
+python -B -s tools/verify_frames.py opening
+```
+
+完成全部画面合成后，可用 `python -B -s tools/verify_frames.py` 一次核对四个横版段落、透明字幕层和竖版。脚本用 FFmpeg 按显示顺序解码为 BGRA，逐段计算 SHA-256，对照原版的无损中间文件。压缩方式和容器时间戳的差异不会干扰核对。
+
+`MATCH` 表示整个段落的像素与参照一致。`DIFF` 表示至少一个像素发生变化。主动改编、字体变动、系统和渲染器版本不同都可能造成变化。若只想确认下载是否完整，请直接核对发行文件的 SHA-256。
+
 ## 录音棚
 
 配乐《一张去海边的票》以 D 大调、120 BPM 写成。在 24 fps 下，每拍正好 12 帧。试着对照车票出现的瞬间，找到声音与图形的落点。
@@ -114,7 +127,8 @@ python -B -s source/replate.py loop --blender 'D:\tools\Blender\blender.exe'
 ## English quick start
 
 1. For the interactive screening room, clone [the repository](https://github.com/wangsiyi7/siliconyahaha-film) and serve `docs` over HTTP. Use `?lang=en` for English, `?lang=en&t=34#watch` to open the reports chapter and `?lang=en#short` for the vertical cut.
-2. For editorial work, download **SiliconYahaha-Edit.zip** from [the release](https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.0). Keep `media` next to the Blender 4.5 file. Mute channel 3 to replace the narration or channel 5 to hide the lower captions.
+2. For editorial work, download **SiliconYahaha-Edit.zip** from [the release](https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1). Keep `media` next to the Blender 4.5 file. Mute channel 3 to replace the narration or channel 5 to hide the lower captions.
 3. For compositing, extract **SiliconYahaha-Source.zip**. This archive includes the ten rendered plates, eleven 3D scenes, sound, fonts and Python source. On Windows use drive D. Install Python 3.12 and FFmpeg with FFprobe, then use the platform setup and the nine commands under **合成与检查** above. Existing plates need no GPU or cloud account.
 4. For a new render, edit a packed scene in Blender 4.5 LTS and use `source/replate.py` with `--proof 56` before rendering a full take. Review the new files under `tmp/rebuild` before replacing any plate.
-5. Check the [rights guide](RIGHTS.md) before redistributing a remix. For contributions to the repository, see [CONTRIBUTING.md](https://github.com/wangsiyi7/siliconyahaha-film/blob/main/CONTRIBUTING.md).
+5. After compositing, run `python tools/verify_frames.py` to compare the decoded picture and lower subtitle layers with the original intermediates. Font and library differences can change rendered pixels.
+6. Check the [rights guide](RIGHTS.md) before redistributing a remix. For contributions to the repository, see [CONTRIBUTING.md](https://github.com/wangsiyi7/siliconyahaha-film/blob/main/CONTRIBUTING.md).

@@ -1,13 +1,17 @@
-# 下载与校验 · Release v1.0.0
+# 下载与校验 · Release v1.0.1
 
-[打开下载页](https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.0) · [SHA-256 清单](SHA256SUMS.txt) · [制作手册](../PRODUCTION.md)
+[打开下载页](https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1) · [SHA-256 清单](SHA256SUMS.txt) · [制作手册](../PRODUCTION.md)
 
 ## 从哪里开始
 
-- **观看**　普通话和中英文可选字幕用 [Chapters.mp4](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Chapters.mp4)。放映设备不能切换字幕时可用 [Mandarin.mp4](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Mandarin.mp4)。
-- **剪辑**　完整解压 [Edit.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Edit.zip)，在 Blender 4.5 中打开主文件。[五轨结构](../edit/README.md)
-- **创作**　[Source.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Source.zip) 包含 305 个制作文件和一份校验清单。解压即可独立使用。改代码时，也可以在 Git 仓库中恢复媒体。
-- **网页**　[Website.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.0/SiliconYahaha-Website.zip) 提供带独立字幕的横版、透明循环动画、静态替代图和嵌入示例。整座放映室在 [展示页源码](../docs/index.html) 中。
+- **观看**　普通话和中英文可选字幕用 [Chapters.mp4](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4)。放映设备不能切换字幕时可用 [Mandarin.mp4](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4)。
+- **剪辑**　完整解压 [Edit.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip)，在 Blender 4.5 中打开主文件。[五轨结构](../edit/README.md)
+- **创作**　[Source.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip) 包含 306 个制作文件和一份校验清单。解压即可独立使用。改代码时，也可以在 Git 仓库中恢复媒体。
+- **网页**　[Website.zip](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip) 提供带独立字幕的横版、透明循环动画、静态替代图和嵌入示例。整座放映室在 [展示页源码](../docs/index.html) 中。
+
+## 画面复现
+
+v1.0.1 保留了首发成片，更新了开场的三维图像采样和纸纹合成。制作包新增 [verify_frames.py](../tools/verify_frames.py)，可在重新合成后逐段核对像素。画面指纹以原版无损中间文件为准，忽略容器时间戳。[核对方法](../PRODUCTION.md#核对画面)
 
 ## 校验一份下载
 
