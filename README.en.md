@@ -1,8 +1,8 @@
 [![Next Stop, Rabbit Hole · The rabbit waits by the sea as a train passes. Select the poster to watch.](docs/images/coastal-print.svg)](https://wangsiyi7.github.io/siliconyahaha-film/?lang=en#watch)
 
-**[Download the film · 1080p](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4)**　 [Watch online · 01:12](https://wangsiyi7.github.io/siliconyahaha-film/?lang=en#watch)　 [All downloads](https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1)　 [中文](README.md)
+**[Film · 1080p](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4)** · [Watch](https://wangsiyi7.github.io/siliconyahaha-film/?lang=en#watch) · [Downloads](https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1) · [中文](README.md)
 
-**Next Stop, Rabbit Hole** is a short animated film made for [SiliconYahaha](https://siliconyahaha.com/). Click the rabbit on a workbench and a train ticket falls out of the page. A reader, a calendar and a stack of reports pass by the window. A blog post about Qinhuangdao leads the way to the sea.
+**Next Stop, Rabbit Hole** is a 72-second animated film made for [SiliconYahaha](https://siliconyahaha.com/). Click the rabbit on a workbench and a train ticket falls out of the page. A reader, a calendar and a stack of reports pass by the window. A blog post about Qinhuangdao leads the way to the sea.
 
 [![Three shots from the film, at the workbench, the station and the coast. Open the chapters.](docs/images/sequence-still.webp)](https://wangsiyi7.github.io/siliconyahaha-film/?lang=en#chapters)
 
@@ -14,7 +14,7 @@
 
 ### Copy a prompt for your coding agent
 
-Open the existing website project in your editor, then give its agent the block below. To keep the current homepage, choose [just the player](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html#embed).
+[**Choose a prompt and copy it**](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html) or paste the block below into the coding agent in your website project.
 
 ```text
 Replace the homepage of this project with Next Stop, Rabbit Hole.
@@ -24,7 +24,7 @@ Test mobile and desktop. Deploy only with existing authorization.
 Return the preview or live URL and rollback instructions.
 ```
 
-**[Open the prompt picker](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html)**　 [Download](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html#download) · [Adapt artwork](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html#remix) · [Update](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html#update) · [Integration guide](docs/agent.md)
+[Embed](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html#embed) · [Download](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html#download) · [Adapt](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html#remix) · [Update](https://wangsiyi7.github.io/siliconyahaha-film/author/en.html#update) · [Guide](docs/agent.md)
 
 <details>
 <summary>Embed just the player</summary>
@@ -79,14 +79,15 @@ Test playback and captions. Report changes and rollback steps.
 
 ## Choose a file
 
-| Use | Direct download | Contents |
-| --- | --- | --- |
-| Screen the film | [Mandarin](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4) | 1920 × 1080, 24 fps, burned-in Chinese captions |
-| Switch languages or audio | [Chapter edition](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4) | 13 chapters, EN and ZH subtitles, narration and music/effects tracks |
-| Record a voice-over | [No narration](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Music.mp4) | Music, station ambience and waves |
-| Add the rabbit to a site | [Web assets](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip) | A six-second transparent loop, stills, web film and captions |
-| Cut a new version | [Blender edit](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip) | Five-channel timeline, 16 picture strips and media |
-| Change the animation | [Production archive](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip) | 11 scenes, rendered plates, sound, samples and scripts |
+| Download | What you get |
+| --- | --- |
+| [Mandarin](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4) | 1080p at 24 fps, with Chinese captions burned in |
+| [Chapters](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4) | 13 chapters, English and Chinese subtitles, two audio tracks |
+| [No narration](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Music.mp4) | Music, station ambience and waves for a new voice-over |
+| [Portrait cut](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Short.mp4) | 30 seconds, reframed for mobile at 1080 × 1920 |
+| [Web assets](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip) | A six-second transparent loop, stills, web film and captions |
+| [Blender edit](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip) | Five-channel timeline, 16 picture strips and media |
+| [Production](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip) | 11 scenes, rendered plates, sound, samples and scripts |
 
 [Screening kit](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Delivery.zip) · [16-shot contact sheet](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Frames.jpg) · [Score · M4A](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Score.m4a) · [Verify downloads](release/README.md#english)
 
