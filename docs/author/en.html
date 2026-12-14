@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Site integration · Next Stop, Rabbit Hole</title>
+  <meta name="description" content="Download the film, use the site template and copy prompts for your coding agent.">
+  <link rel="icon" href="../images/rabbit.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="frame">
+    <header>
+      <a class="brand" href="../?lang=en"><img src="../images/rabbit.svg" width="31" height="33" alt="">SiliconYahaha</a>
+      <nav class="links" aria-label="Related pages">
+        <a href="../?lang=en#watch">Watch</a>
+        <a class="repo" href="https://github.com/wangsiyi7/siliconyahaha-film">GitHub</a>
+        <a class="locale" href="./" lang="zh-CN">中文</a>
+      </nav>
+    </header>
+    <main>
+      <div class="lead">
+        <div>
+          <h1>Bring the film to your site</h1>
+          <p>Preview the homepage, or copy one task for the agent in your site project.</p>
+          <div class="actions">
+            <a class="master" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 2v11m-5-5 5 5 5-5M3 12v5h14v-5"/></svg>Mandarin MP4 · 1080p</a>
+            <a href="../home/">Preview homepage ↗</a>
+          </div>
+        </div>
+        <a class="poster" href="../home/"><img src="../images/coastal-print.svg" width="1600" height="548" alt="Preview the Next Stop, Rabbit Hole homepage"></a>
+      </div>
+      <section class="picker" aria-labelledby="tasks">
+        <div>
+          <h2 id="tasks"><span class="num" aria-hidden="true">01</span>For your agent</h2>
+          <nav aria-label="Choose a task">
+            <a href="#home">Replace the homepage</a>
+            <a href="#embed">Embed the film</a>
+            <a href="#download">Download assets</a>
+            <a href="#remix">Reuse the artwork</a>
+            <a href="#update">Update assets</a>
+          </nav>
+        </div>
+        <div style="min-width:0">
+          <section class="panel" id="home" aria-labelledby="home-name">
+            <div class="line">
+              <h3 id="home-name">Replace the homepage</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>Copy prompt</span></button>
+            </div>
+            <p>Use the film as the homepage and keep the rest of the site.</p>
+            <pre tabindex="0"><code>Replace the homepage of this project with Next Stop, Rabbit Hole.
+Follow the homepage section in https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+Keep the navigation, projects, blog and all other routes.
+Test mobile and desktop. Deploy only with existing authorization.
+Return the preview or live URL and rollback instructions.</code></pre>
+            <div class="fine">
+              <a href="../home/">See the page</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">Implementation guide</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+          <section class="panel" id="embed" aria-labelledby="embed-name">
+            <div class="line">
+              <h3 id="embed-name">Embed the film</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>Copy prompt</span></button>
+            </div>
+            <p>Keep the homepage and add a player where it fits.</p>
+            <pre tabindex="0"><code>Add a film player to the work section on the existing homepage.
+Follow the embed section in https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+Use the site's layout. Bring only the film, poster and captions.
+No autoplay. Check mobile, keyboard controls and subtitles.
+Return the preview and a summary of the changes.</code></pre>
+            <div class="fine">
+              <a href="../home/embed.html">Try player</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">Implementation guide</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+          <section class="panel" id="download" aria-labelledby="download-name">
+            <div class="line">
+              <h3 id="download-name">Download assets</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>Copy prompt</span></button>
+            </div>
+            <p>Save the full film and the web assets without changing the site.</p>
+            <pre tabindex="0"><code>Download the 1080p Mandarin MP4 and the website asset ZIP.
+Use the download section in https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+Check SHA-256. Save both in a separate project folder.
+Leave the site untouched. Report the paths, sizes and checksums.</code></pre>
+            <div class="fine">
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1">All files</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">Implementation guide</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+          <section class="panel" id="remix" aria-labelledby="remix-name">
+            <div class="line">
+              <h3 id="remix-name">Reuse the artwork</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>Copy prompt</span></button>
+            </div>
+            <p>Study a shot and reuse only the parts that fit the project.</p>
+            <pre tabindex="0"><code>Adapt one detail of Next Stop, Rabbit Hole to this site.
+See the reuse section in https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+Start with the transparent rabbit and its static fallback.
+Respect the current design, interactions and reduced motion.
+Return a preview, sources and edits without replacing the page.</code></pre>
+            <div class="fine">
+              <a href="../?lang=en#making">See the process</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">Implementation guide</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+          <section class="panel" id="update" aria-labelledby="update-name">
+            <div class="line">
+              <h3 id="update-name">Update assets</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>Copy prompt</span></button>
+            </div>
+            <p>Compare the installed files and keep all local changes.</p>
+            <pre tabindex="0"><code>Refresh the film assets already installed in this site.
+See the update section in https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+Compare the local record with the latest publication.
+Preserve custom edits and list conflicts separately.
+Test playback and captions. Report changes and rollback steps.</code></pre>
+            <div class="fine">
+              <a href="assets.json">Read manifest</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">Implementation guide</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+        </div>
+      </section>
+      <section class="files" aria-labelledby="files">
+        <h2 id="files"><span class="num" aria-hidden="true">02</span>Direct downloads</h2>
+        <div class="grid">
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Homepage.zip"><span><b>Standalone homepage</b><small>Standalone page and embeddable player</small></span><span>17.2 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip"><span><b>Web assets</b><small>Film, subtitles, rabbit and stills</small></span><span>21.3 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4"><span><b>Mandarin film</b><small>72 seconds with burned-in Chinese captions</small></span><span>63.8 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Short.mp4"><span><b>Portrait cut</b><small>30 seconds, reframed for mobile</small></span><span>24.1 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip"><span><b>Editing timeline</b><small>Blender timeline with all five tracks</small></span><span>109.7 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip"><span><b>Production archive</b><small>Scenes, rendered plates, scripts and sound</small></span><span>444.7 MB ↓</span></a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1">All release files · v1.0.1</a>
+      <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/RIGHTS.md">Rights and credits</a>
+      <a href="assets.json">Asset manifest · JSON</a>
+      <a href="https://github.com/wangsiyi7/siliconyahaha-film">Back to GitHub ↗</a>
+    </footer>
+  </div>
+</body>
+</html>

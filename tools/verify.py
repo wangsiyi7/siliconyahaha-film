@@ -3,7 +3,9 @@
 import argparse
 import ast
 import hashlib
+from html import unescape
 from html.parser import HTMLParser
+import io
 import json
 import os
 from pathlib import Path
@@ -11,6 +13,8 @@ import re
 import shutil
 import subprocess
 from urllib.parse import urlsplit, unquote
+
+import export_site
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "docs"
@@ -33,6 +37,8 @@ def lookup(base, url):
     if parsed.scheme or parsed.netloc or not parsed.path:
         return
     path = (base / unquote(parsed.path)).resolve()
+    if parsed.path.endswith("/"):
+        path = (path / "index.html").resolve()
     check(
         ROOT in path.parents and path.is_file() and path.stat().st_size > 0, f"Missing link: {url}"
     )
@@ -161,6 +167,57 @@ def check_site():
     return page
 
 
+def check_handoff(entries):
+    supplement = text(ROOT / "release/Homepage.sha256").strip().split("  ")
+    name = "SiliconYahaha-Homepage.zip"
+    check(len(supplement) == 2 and supplement[1] == name, "Invalid homepage checksum")
+    archive = io.BytesIO()
+    export_site.save_zip(archive)
+    check(hashlib.sha256(archive.getbuffer()).hexdigest() == supplement[0], "Rebuild the homepage ZIP")
+    entries[name] = supplement[0]
+    manifest = json.loads(text(SITE / "author/assets.json"))
+    assets = {item["filename"]: item for item in manifest["assets"]}
+    check(manifest["schema"] == 1 and manifest["tag"] == "v1.0.1", "Wrong handoff version")
+    check(len(assets) == len(manifest["assets"]) and assets.keys() == entries.keys(), "Asset inventory")
+    for key, item in assets.items():
+        check(item["url"] == DOWNLOAD + key, "Bad asset URL for " + key)
+        check(item["sha256"] == entries[key] and item["bytes"] > 0, "Bad asset data for " + key)
+    check(assets[name]["bytes"] == archive.tell(), "Homepage size mismatch")
+    for key, body in export_site.archive_files().items():
+        if key == "checksums.sha256":
+            continue
+        info = assets[name]["members"][export_site.NAME + "/" + key]
+        check(info["sha256"] == hashlib.sha256(body).hexdigest(), "Bad member digest for " + key)
+        check(info["bytes"] == len(body), "Bad member size for " + key)
+    guide = text(SITE / "agent.md")
+    for rel in ("home/index.html", "home/embed.html", "author/index.html", "author/en.html"):
+        path = SITE / rel
+        raw = text(path)
+        parsed = ScreeningRoom()
+        parsed.feed(raw)
+        for link in parsed.links:
+            lookup(path.parent, link)
+            if link.startswith("#"):
+                check(link[1:] in parsed.ids, f"Missing {link} in {rel}")
+            if link.startswith(DOWNLOAD):
+                check(link.removeprefix(DOWNLOAD) in assets, "Missing download " + link)
+        check(set(parsed.refs) <= parsed.ids, "Invalid labels in " + rel)
+        if rel.startswith("home/"):
+            check(parsed.controls == ["video"] and len(parsed.lang) == 3, "Player in " + rel)
+            check('preload="none"' in raw and "playsinline" in raw, "Mobile playback in " + rel)
+            continue
+        check("{{" not in raw, "Unfilled template value in " + rel)
+        check({"home", "embed", "download", "remix", "update"} <= parsed.ids, "Prompt choices")
+        prompts = re.findall(r"<pre[^>]*><code>(.*?)</code></pre>", raw, re.S)
+        check(len(prompts) == 5, "Five prompts expected in " + rel)
+        readme = text(ROOT / ("README.en.md" if rel.endswith("en.html") else "README.md"))
+        for prompt in prompts:
+            check(unescape(prompt) in readme and manifest["guide"] in prompt, "Prompt drift in " + rel)
+    for action in ("替换首页", "嵌入影片", "下载资料", "参考改编", "更新素材"):
+        check("## " + action in guide, "Missing agent instructions for " + action)
+    print("Handoff: reproducible homepage, asset index, embedded player and ten matching prompts")
+
+
 def check_production(page):
     for base in ["source", "tools"]:
         for script in (ROOT / base).glob("*.py"):
@@ -189,9 +246,13 @@ def check_production(page):
     entries = {row.split("  ")[1]: row.split("  ")[0] for row in records}
     check(len(entries) == len(records) == 10, "Release file count mismatch")
     check(all(re.fullmatch("[a-f0-9]{64}", v) for v in entries.values()), "Invalid SHA-256")
+    check_handoff(entries)
     links = {url.removeprefix(DOWNLOAD) for url in page.links if url.startswith(DOWNLOAD)}
     check(len(links) == 8 and links.issubset(entries), "Check download links")
-    for path in ["README.md", "README.en.md", "PRODUCTION.md", "release/README.md"]:
+    for path in [
+        "README.md", "README.en.md", "PRODUCTION.md", "release/README.md",
+        "docs/agent.md", "release/HOMEPAGE.md",
+    ]:
         files = set(re.findall(re.escape(DOWNLOAD) + r"([A-Za-z0-9.-]+)", text(ROOT / path)))
         check(files.issubset(entries) and files, "Bad release link in " + path)
     check(

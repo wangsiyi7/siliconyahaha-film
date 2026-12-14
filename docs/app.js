@@ -56,6 +56,7 @@
   function setLanguage(en) {
     english = en;
     root.lang = en ? 'en' : 'zh-CN';
+    $('#author-link').href = en ? 'author/en.html' : 'author/';
     document.title = translate('下一站，兔子洞','Next Stop, Rabbit Hole') + ' · SiliconYahaha';
     bilingual.forEach(([el, zh, value]) => {el.textContent = en ? value : zh;});
     aria.forEach(([el, zh, value]) => {el.setAttribute('aria-label', en ? value : zh);});

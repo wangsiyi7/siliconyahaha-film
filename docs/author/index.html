@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>网站接入与素材 · 下一站，兔子洞</title>
+  <meta name="description" content="给椒盐玉兔的影片下载、网站模板和可复制的 Agent 指令。支持替换首页、嵌入播放器、下载、改编和更新。">
+  <link rel="icon" href="../images/rabbit.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="frame">
+    <header>
+      <a class="brand" href="../"><img src="../images/rabbit.svg" width="31" height="33" alt="">椒盐玉兔</a>
+      <nav class="links" aria-label="相关页面">
+        <a href="../#watch">看正片</a>
+        <a class="repo" href="https://github.com/wangsiyi7/siliconyahaha-film">GitHub</a>
+        <a class="locale" href="en.html" lang="en">English</a>
+      </nav>
+    </header>
+    <main>
+      <div class="lead">
+        <div>
+          <h1>把短片放进网站</h1>
+          <p>先看首页效果，或选一个任务，把指令复制给网站项目里的 Agent。</p>
+          <div class="actions">
+            <a class="master" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4"><svg aria-hidden="true" viewBox="0 0 20 20"><path d="M10 2v11m-5-5 5 5 5-5M3 12v5h14v-5"/></svg>下载中文正片 · 1080p</a>
+            <a href="../home/">预览新首页 ↗</a>
+          </div>
+        </div>
+        <a class="poster" href="../home/"><img src="../images/coastal-print.svg" width="1600" height="548" alt="预览《下一站，兔子洞》影片首页"></a>
+      </div>
+      <section class="picker" aria-labelledby="tasks">
+        <div>
+          <h2 id="tasks"><span class="num" aria-hidden="true">01</span>给 Agent</h2>
+          <nav aria-label="选择任务">
+            <a href="#home">替换首页</a>
+            <a href="#embed">嵌入影片</a>
+            <a href="#download">下载资料</a>
+            <a href="#remix">参考改编</a>
+            <a href="#update">更新素材</a>
+          </nav>
+        </div>
+        <div style="min-width:0">
+          <section class="panel" id="home" aria-labelledby="home-name">
+            <div class="line">
+              <h3 id="home-name">替换首页</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>复制指令</span></button>
+            </div>
+            <p>将网站首页换成影片页，保留原站导航和其他页面。</p>
+            <pre tabindex="0"><code>请在当前网站项目中，把首页换成《下一站，兔子洞》的影片页。
+操作说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「替换首页」执行，保留原站导航、作品、博客和其他路由。
+检查手机和桌面预览，沿用已有授权的发布流程，给我地址和回退方法。</code></pre>
+            <div class="fine">
+              <a href="../home/">查看首页</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">接入说明</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+          <section class="panel" id="embed" aria-labelledby="embed-name">
+            <div class="line">
+              <h3 id="embed-name">嵌入影片</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>复制指令</span></button>
+            </div>
+            <p>保留首页，只在合适的位置加入一段可点播的视频。</p>
+            <pre tabindex="0"><code>请在当前网站首页的作品区加入《下一站，兔子洞》播放器。
+操作说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「嵌入影片」执行，沿用原有版式，只取视频、封面和字幕。
+禁止自动播放，检查手机、字幕和键盘操作，给我预览与修改清单。</code></pre>
+            <div class="fine">
+              <a href="../home/embed.html">预览播放器</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">接入说明</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+          <section class="panel" id="download" aria-labelledby="download-name">
+            <div class="line">
+              <h3 id="download-name">下载资料</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>复制指令</span></button>
+            </div>
+            <p>下载原版正片和网页素材，保留原始文件名。</p>
+            <pre tabindex="0"><code>请下载《下一站，兔子洞》的 1080p 中文正片和网站素材包。
+操作说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「下载资料」核对 SHA-256，保存在当前项目的独立资料目录。
+只下载，不改网页，不部署。返回文件路径、大小和校验结果。</code></pre>
+            <div class="fine">
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1">全部附件</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">接入说明</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+          <section class="panel" id="remix" aria-labelledby="remix-name">
+            <div class="line">
+              <h3 id="remix-name">参考改编</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>复制指令</span></button>
+            </div>
+            <p>参考原片的镜头和动效，只提取这次要用的素材。</p>
+            <pre tabindex="0"><code>请参考《下一站，兔子洞》为当前网站做一处小改动。
+素材说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「参考改编」检查现有设计，优先试用透明玉兔和静态首帧。
+保留品牌和原有交互，支持减少动态效果，列出素材出处和修改。
+先交付预览，不替换整页。</code></pre>
+            <div class="fine">
+              <a href="../#making">查看制作过程</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">接入说明</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+          <section class="panel" id="update" aria-labelledby="update-name">
+            <div class="line">
+              <h3 id="update-name">更新素材</h3>
+              <button class="copy" type="button"><svg aria-hidden="true" viewBox="0 0 18 20"><rect x="5" y="5" width="11" height="13" rx="1.2"/><path d="M12 5V2H2v12h3"/></svg><span>复制指令</span></button>
+            </div>
+            <p>比较已接入的素材，只更新有变化且没有本地改动的文件。</p>
+            <pre tabindex="0"><code>请更新当前网站已接入的《下一站，兔子洞》素材。
+操作说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「更新素材」对比上次记录和最新发布，只更新已接入的文件。
+保留本地修改，冲突单列。校验字幕与播放，给出版本差异和回退方法。</code></pre>
+            <div class="fine">
+              <a href="assets.json">查看文件清单</a>
+              <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/docs/agent.md">接入说明</a>
+              <span role="status" class="status"></span>
+            </div>
+          </section>
+        </div>
+      </section>
+      <section class="files" aria-labelledby="files">
+        <h2 id="files"><span class="num" aria-hidden="true">02</span>直接下载</h2>
+        <div class="grid">
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Homepage.zip"><span><b>影片首页</b><small>完整网页和独立播放器</small></span><span>17.2 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip"><span><b>网页素材</b><small>网页视频、字幕、透明玉兔和静态图</small></span><span>21.3 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4"><span><b>中文正片</b><small>72 秒，普通话与内嵌中文字幕</small></span><span>63.8 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Short.mp4"><span><b>竖屏短片</b><small>30 秒，独立竖屏构图</small></span><span>24.1 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip"><span><b>剪辑工程</b><small>Blender 五轨时间线和配套媒体</small></span><span>109.7 MB ↓</span></a>
+          <a class="file" href="https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip"><span><b>完整制作包</b><small>场景、渲染素材、脚本和声音</small></span><span>444.7 MB ↓</span></a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1">全部版本文件 · v1.0.1</a>
+      <a href="https://github.com/wangsiyi7/siliconyahaha-film/blob/main/RIGHTS.md">许可与署名</a>
+      <a href="assets.json">资源与校验清单 · JSON</a>
+      <a href="https://github.com/wangsiyi7/siliconyahaha-film">返回 GitHub ↗</a>
+    </footer>
+  </div>
+</body>
+</html>

@@ -1,85 +1,129 @@
-<p align="center">
-  <a href="https://wangsiyi7.github.io/siliconyahaha-film/#watch"><img src="docs/images/ticket.webp" width="100%" alt="下一站，兔子洞 · 点击车票播放 72 秒动画短片"></a>
-</p>
+[![下一站，兔子洞 · 红围巾的玉兔坐在海边，电车从身后驶过。点击观看正片。](docs/images/coastal-print.svg)](https://wangsiyi7.github.io/siliconyahaha-film/#watch)
 
-<p align="center">
-  <a href="https://wangsiyi7.github.io/siliconyahaha-film/#watch"><b>▶︎ 播放正片</b></a> &nbsp;·&nbsp; <a href="https://wangsiyi7.github.io/siliconyahaha-film/#short">30 秒竖版</a> &nbsp;·&nbsp; <a href="https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1">下载与工程</a> &nbsp;·&nbsp; <a href="PRODUCTION.md">制作手册</a> &nbsp;·&nbsp; <a href="README.en.md">English</a>
-</p>
+**[下载中文正片 · 1080p](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4)**　 [在线观看 · 01:12](https://wangsiyi7.github.io/siliconyahaha-film/#watch)　 [全部下载](https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1)　 [English](README.en.md)
 
-**点一下网页里的兔子，会去哪里？**
+**《下一站，兔子洞》** 是为 [椒盐玉兔 SiliconYahaha](https://siliconyahaha.com/) 做的动画短片。工作台上点一下兔子，一张车票就从网页里掉了出来。沿途经过阅读器、日历和几本厚报告，终点藏在一篇写秦皇岛的博客里。
 
-一张车票从工作台上冒了出来。围着红围巾的玉兔拎上箱子，穿过车站，把网页里的阅读器、日历和一摞 AI 报告装进旅程。最后，一篇博客把它带到了秦皇岛的海边。
+[![正片里的三幕，从工作台经过车站，抵达海边。点击跳到分镜。](docs/images/sequence-still.webp)](https://wangsiyi7.github.io/siliconyahaha-film/#chapters)
 
-《下一站，兔子洞》是为 [椒盐玉兔 SiliconYahaha](https://siliconyahaha.com/) 制作的开源动画短片。你可以[逐章观看](https://wangsiyi7.github.io/siliconyahaha-film/#chapters)，也可以打开成片背后的 Blender 场景、剪辑时间线和原创乐谱。
+## 给椒盐玉兔
 
-<p align="center">
-  <a href="https://wangsiyi7.github.io/siliconyahaha-film/#chapters">
-    <picture>
-      <source media="(prefers-reduced-motion: reduce)" srcset="docs/images/sequence-still.webp">
-      <img src="docs/images/sequence.webp" alt="三段动态镜头，工作台、车站与海岸" width="100%">
-    </picture>
-  </a>
-</p>
+**留一份成片**　[下载 72 秒中文原片](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4)（63.8 MB）。普通话旁白，画面自带中文字幕，可以直接播放和转发。手机发布另有 [30 秒竖屏版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Short.mp4)。
 
-<p align="center"><sub>1080p &nbsp; / &nbsp; 24 fps &nbsp; / &nbsp; 01:12 &nbsp; / &nbsp; 普通话 · 中英字幕</sub></p>
+**放进网站**　[预览影片首页](https://wangsiyi7.github.io/siliconyahaha-film/home/) · [下载可部署首页](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Homepage.zip) · [只看播放器](https://wangsiyi7.github.io/siliconyahaha-film/home/embed.html) · [提取网页素材](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip)
 
-## 沿途停靠
+### 复制给你的 Agent
 
-点击时间，从对应的章节开始看。
+在原网站项目里打开编码助手，复制下面整段。想保留原首页，可以改选[只嵌入播放器](https://wangsiyi7.github.io/siliconyahaha-film/author/#embed)。
 
-| 时间 | 镜头 | 源文件 |
-| :--- | :--- | :--- |
-| [00:00](https://wangsiyi7.github.io/siliconyahaha-film/?t=0#watch) | 工作台上的第一声点击 | [工作台](renders/workbench.blend) |
-| [00:08](https://wangsiyi7.github.io/siliconyahaha-film/?t=8#watch) | 一张前往兔子洞的车票 | [车站](renders/station.blend) |
-| [00:18](https://wangsiyi7.github.io/siliconyahaha-film/?t=18#watch) | 微信里的一条链接，变成阅读卡 | [动效](source/tools_reel.py) |
-| [00:34](https://wangsiyi7.github.io/siliconyahaha-film/?t=34#watch) | 翻开报告，再翻一页日历 | [翻页](source/archive_reel.py) |
-| [00:50](https://wangsiyi7.github.io/siliconyahaha-film/?t=50#watch) | 秦皇岛的特产是什么？ | [明信片](source/closing.py) |
-| [00:58](https://wangsiyi7.github.io/siliconyahaha-film/?t=58#watch) | 骑车去海边找答案 | [海岸](renders/coast.blend) |
+```text
+请在当前网站项目中，把首页换成《下一站，兔子洞》的影片页。
+操作说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「替换首页」执行，保留原站导航、作品、博客和其他路由。
+检查手机和桌面预览，沿用已有授权的发布流程，给我地址和回退方法。
+```
 
-## 把第 56 帧拆开看
+**[打开一键复制页](https://wangsiyi7.github.io/siliconyahaha-film/author/)**　 [只下载](https://wangsiyi7.github.io/siliconyahaha-film/author/#download) · [参考改编](https://wangsiyi7.github.io/siliconyahaha-film/author/#remix) · [以后更新](https://wangsiyi7.github.io/siliconyahaha-film/author/#update) · [接入说明](docs/agent.md)
 
-[![玉兔的网格、白模与最终上色效果，拖动比较三种状态](docs/images/process.webp)](https://wangsiyi7.github.io/siliconyahaha-film/#making)
+<details>
+<summary>只把影片嵌入现有页面</summary>
 
-在[放映室](https://wangsiyi7.github.io/siliconyahaha-film/#making)拖动分界线，看网格怎样组成耳朵、围巾和车票。想自己试试，可以直接下载 [loop.blend](renders/loop.blend)，在 Blender 4.5 中跳到第 56 帧。贴图已经打包进文件。
+```text
+请在当前网站首页的作品区加入《下一站，兔子洞》播放器。
+操作说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「嵌入影片」执行，沿用原有版式，只取视频、封面和字幕。
+禁止自动播放，检查手机、字幕和键盘操作，给我预览与修改清单。
+```
 
-**画面**　10 组三维镜头共 1,176 帧。Python 和 Skia 将透明素材与界面、文字和转场合成，横版最终为 1,728 帧。竖版有[独立的镜头与排版](source/portrait.py)。
+</details>
 
-**声音**　[《一张去海边的票》](https://wangsiyi7.github.io/siliconyahaha-film/#music-title)写在 D 大调上，每分钟 120 拍，刚好每拍 12 帧。[乐谱](source/score.py)里能找到每件乐器的音高与力度，[音效](source/foley.py)里藏着纸张、车站和海浪。
+<details>
+<summary>只下载正片和素材，保留原站</summary>
 
-## 带走一份拷贝
+```text
+请下载《下一站，兔子洞》的 1080p 中文正片和网站素材包。
+操作说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「下载资料」核对 SHA-256，保存在当前项目的独立资料目录。
+只下载，不改网页，不部署。返回文件路径、大小和校验结果。
+```
 
-| 用途 | 下载 | MB |
-| :--- | :--- | ---: |
-| 离线观看，切换旁白、字幕与 13 个章节 | [双音轨章节版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4) | 65.1 |
-| 直接放映，普通话与中文字幕 | [横版正片](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4) | 63.8 |
-| 重新配音，保留音乐与音效 | [无旁白版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Music.mp4) | 63.0 |
-| 手机分享，1080 × 1920 | [30 秒竖版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Short.mp4) | 24.1 |
-| 重新剪辑，16 段画面与五条轨道 | [Blender 剪辑包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip) | 109.7 |
-| 重做动画、合成、配乐与音效 | [完整制作包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip) | 444.7 |
-| 网页嵌入，含透明循环动画 | [网站素材包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip) | 21.3 |
+</details>
 
-[放映与海报合集](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Delivery.zip) &nbsp;·&nbsp; [16 格分镜表](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Frames.jpg) &nbsp;·&nbsp; [原声 M4A](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Score.m4a) &nbsp;·&nbsp; [SHA-256](release/SHA256SUMS.txt) &nbsp;·&nbsp; [下载校验](release/README.md)
+<details>
+<summary>沿用网站风格，借用玉兔与动效</summary>
 
-> **要重新合成整片，请选上面的「完整制作包」。** GitHub 自动生成的 Source code 只包含仓库快照。制作包另含十组渲染素材、录音、乐器采样与字体，可以离线合成。
+```text
+请参考《下一站，兔子洞》为当前网站做一处小改动。
+素材说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「参考改编」检查现有设计，优先试用透明玉兔和静态首帧。
+保留品牌和原有交互，支持减少动态效果，列出素材出处和修改。
+先交付预览，不替换整页。
+```
 
-## 在本地开一间放映室
+</details>
 
-有 Python 3 就能预览网页。Windows 用户请在 D 盘的工作目录运行。
+<details>
+<summary>下次更新时，保留本地改动</summary>
+
+```text
+请更新当前网站已接入的《下一站，兔子洞》素材。
+操作说明 https://wangsiyi7.github.io/siliconyahaha-film/agent.md
+按「更新素材」对比上次记录和最新发布，只更新已接入的文件。
+保留本地修改，冲突单列。校验字幕与播放，给出版本差异和回退方法。
+```
+
+</details>
+
+## 按用途取素材
+
+| 想做什么 | 直接下载 | 内容 |
+| --- | --- | --- |
+| 放映或转发 | [中文正片](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4) | 1920 × 1080，24 fps，内嵌中文字幕 |
+| 切换语言和音轨 | [章节版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4) | 13 章，中英字幕，旁白与纯配乐音效两轨 |
+| 自己配音 | [无旁白版](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Music.mp4) | 保留音乐、车站声和海浪声 |
+| 在网页里用玉兔 | [网站素材包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip) | 6 秒透明循环、静态图、网页视频与字幕 |
+| 做一版新剪辑 | [Blender 剪辑包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip) | 五轨时间线、16 段画面和配套媒体 |
+| 改模型或镜头 | [完整制作包](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip) | 11 个场景、渲染素材、音频与脚本 |
+
+[成片、海报与字幕合集](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Delivery.zip) · [16 格分镜](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Frames.jpg) · [原声 M4A](https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Score.m4a) · [文件校验](release/README.md)
+
+需要离线重做全片时，选 **完整制作包**。GitHub 自动生成的 `Source code` 仅含仓库文件，渲染素材和录音随制作包提供。
+
+## 从一帧开始改
+
+[![第 56 帧的网格、白模与最终画面。点击打开可拖动的对比视图。](docs/images/process.webp)](https://wangsiyi7.github.io/siliconyahaha-film/#making)
+
+在[放映室](https://wangsiyi7.github.io/siliconyahaha-film/#making)拖动分界线，看看红围巾怎样从网格变成织物。也可以在 Blender 4.5 打开 [loop.blend](renders/loop.blend)，直接跳到第 56 帧。贴图已经打包在场景里。
+
+| 从这里看 | 对应的工程 |
+| --- | --- |
+| [00:00 · 工作台](https://wangsiyi7.github.io/siliconyahaha-film/?t=0#watch) | [桌面场景](renders/workbench.blend) · [点击与车票](source/opening.py) |
+| [00:08 · 电车进站](https://wangsiyi7.github.io/siliconyahaha-film/?t=8#watch) | [车站](renders/station.blend) · [列车建模](source/railway.py) |
+| [00:18 · 阅读器](https://wangsiyi7.github.io/siliconyahaha-film/?t=18#watch) | [手机场景](renders/reader.blend) · [产品动效](source/tools_reel.py) |
+| [00:34 · 报告与日历](https://wangsiyi7.github.io/siliconyahaha-film/?t=34#watch) | [书本](renders/reports.blend) · [翻页与排版](source/archive_reel.py) |
+| [00:50 · 一张明信片](https://wangsiyi7.github.io/siliconyahaha-film/?t=50#watch) | [博客与胶片](source/closing.py) |
+| [00:58 · 海边见](https://wangsiyi7.github.io/siliconyahaha-film/?t=58#watch) | [海岸和灯塔](renders/coast.blend) · [环境音效](source/foley.py) |
+
+原声[《一张去海边的票》](https://wangsiyi7.github.io/siliconyahaha-film/#music-title)每分钟 120 拍，正好每拍 12 帧。[乐谱](source/score.py)和[竖屏重构](source/portrait.py)也在仓库里。
+
+<details>
+<summary>本地运行与导出首页</summary>
+
+在工作目录中执行以下命令。首页导出仅使用仓库自带的文件，需 Python 3.11 或以上版本。
 
 ```sh
 git clone https://github.com/wangsiyi7/siliconyahaha-film.git
 cd siliconyahaha-film
-python -m http.server 8000 --bind 127.0.0.1 --directory docs
+python tools/export_site.py home --out build/home
+python -m http.server 8012 --bind 127.0.0.1 --directory build/home
 ```
 
-打开 [本地放映室](http://127.0.0.1:8000/)。要在仓库内开发，可运行 `python tools/restore.py PATH_TO_ZIP` 恢复制作或剪辑素材。脚本会核对下载包的 SHA-256 并保留现有文件。
+打开 [本地首页](http://127.0.0.1:8012/)。要看完整放映室，把最后一个参数改为 `docs`。播放器和静态素材的独立导出见[接入说明](docs/agent.md)。
 
-[从第一帧开始制作](PRODUCTION.md) &nbsp;·&nbsp; [五轨剪辑指南](edit/README.md) &nbsp;·&nbsp; [核对画面](PRODUCTION.md#核对画面) &nbsp;·&nbsp; [参与贡献](CONTRIBUTING.md)
+</details>
 
-## 许可与致谢
+[制作手册](PRODUCTION.md) · [剪辑指南](edit/README.md) · [复现校验](PRODUCTION.md#核对画面) · [参与贡献](CONTRIBUTING.md)
 
-代码与技术文档使用 [MIT](LICENSE)。项目拥有权利的原创动画、模型、配乐与音效按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans) 提供。感谢 [VSCO 2 CE](assets/vsco/provenance.json) 的乐器采样和 [Noto](docs/fonts/OFL.txt) 字体。原站品牌、产品界面与合成语音有各自的权利边界，改编前请读[许可与署名](RIGHTS.md)。
+## 许可与署名
 
----
-
-<p align="center"><a href="https://siliconyahaha.com/"><img src="docs/images/rabbit.svg" width="38" alt="SiliconYahaha"></a><br><sub>生活不止，AI 不停。</sub></p>
+代码与技术文档采用 [MIT](LICENSE)，项目自有的原创动画、模型、配乐和音效采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。品牌、网页界面、字体和合成旁白分别适用其原有条款。[查看许可与署名范例](RIGHTS.md)。

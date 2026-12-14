@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "repository": "https://github.com/wangsiyi7/siliconyahaha-film",
+  "tag": "v1.0.1",
+  "release": "https://github.com/wangsiyi7/siliconyahaha-film/releases/tag/v1.0.1",
+  "guide": "https://wangsiyi7.github.io/siliconyahaha-film/agent.md",
+  "credits": "https://github.com/wangsiyi7/siliconyahaha-film/blob/main/RIGHTS.md",
+  "assets": [
+    {
+      "filename": "SiliconYahaha-Mandarin.mp4",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Mandarin.mp4",
+      "bytes": 63798984,
+      "sha256": "64adf14fda9ae026b1bbb5ce772977f84fad720b20d7c09e33f074ca1b0f46ac"
+    },
+    {
+      "filename": "SiliconYahaha-Homepage.zip",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Homepage.zip",
+      "bytes": 17156747,
+      "sha256": "0e443033ec65c5eb5de35626ccd3ff45989b22d38d2f0c4ab81259487cae5d62",
+      "members": {
+        "SiliconYahaha-Homepage/LICENSE": {
+          "bytes": 1092,
+          "sha256": "0073a7e910946b098eb2207e44e22a6f5cce1eaf3ab2f6431da04e2d74938258"
+        },
+        "SiliconYahaha-Homepage/OFL.txt": {
+          "bytes": 4350,
+          "sha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6"
+        },
+        "SiliconYahaha-Homepage/README.md": {
+          "bytes": 2643,
+          "sha256": "5b73048f26c31204f78849b8c3dbb559f935777de763758808c121655bd0f994"
+        },
+        "SiliconYahaha-Homepage/RIGHTS.md": {
+          "bytes": 3759,
+          "sha256": "8e4fef6dbed7cf1d1ae12687985aff6076aeb60a4708e60a41b9f5818463dcb1"
+        },
+        "SiliconYahaha-Homepage/site/embed.html": {
+          "bytes": 941,
+          "sha256": "16d22a22daacaf2a1cf66393d8be0843b8d7c6903421e3847b14ce5df46789af"
+        },
+        "SiliconYahaha-Homepage/site/images/coast.webp": {
+          "bytes": 147910,
+          "sha256": "aa4cf6a9c9b69dc84d1ca6891e793329cbb2896c522e17aa59e9e1a16548c427"
+        },
+        "SiliconYahaha-Homepage/site/images/coastal-print.svg": {
+          "bytes": 43130,
+          "sha256": "cc0e6a8f8cf44098c5bbb395cf55e7b52d5b6a6ae7d83c6faad23f140cf35cc8"
+        },
+        "SiliconYahaha-Homepage/site/images/rabbit.svg": {
+          "bytes": 545,
+          "sha256": "86fc9c11e89c798a864a80e884206f15848a7d11f3b4c80f167b3095bfa5823d"
+        },
+        "SiliconYahaha-Homepage/site/index.html": {
+          "bytes": 10044,
+          "sha256": "9f29c586e0d561f34337b1374ed3e4e7a6985aab44ee486c6ed1a88a717ad9e5"
+        },
+        "SiliconYahaha-Homepage/site/media/film.chapters.vtt": {
+          "bytes": 685,
+          "sha256": "d66f247f7be4e4aa5701e69fc164a467f6509f2107f1d981ce218e97c832fe27"
+        },
+        "SiliconYahaha-Homepage/site/media/film.en.vtt": {
+          "bytes": 1366,
+          "sha256": "6fd2c35434a924150ec893194090fd7957e072894408c4a47a36721a731f7a72"
+        },
+        "SiliconYahaha-Homepage/site/media/film.mp4": {
+          "bytes": 16935591,
+          "sha256": "60a878182ba1044e15c2f03a192903e700ef49b984053124b39005d3545a5a45"
+        },
+        "SiliconYahaha-Homepage/site/media/film.zh-CN.vtt": {
+          "bytes": 1371,
+          "sha256": "3e96b88870b07f298a734f4f1ccc2d64cb3e20a60ca8c2ad5426e7ab7fbb79b4"
+        }
+      }
+    },
+    {
+      "filename": "SiliconYahaha-Website.zip",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Website.zip",
+      "bytes": 21317568,
+      "sha256": "25713a4b4feb9f1348726f9ec967b47c047c7fead2601d0cae11b3b54c18fe72",
+      "members": {
+        "SiliconYahaha-Website/README.md": {
+          "bytes": 3970,
+          "sha256": "5db4102f648a48e77d85c1c4ec06ad85cf312d653249c8ff1f178c56349d7925"
+        },
+        "SiliconYahaha-Website/film-poster.webp": {
+          "bytes": 76512,
+          "sha256": "8cfcea34f047bad17b169e0bd1b03fd4a8189ac10270c09685ed395aafb53935"
+        },
+        "SiliconYahaha-Website/film.chapters.vtt": {
+          "bytes": 740,
+          "sha256": "a76c737d614362f4f1c8dfdf167b6599a06ee395f2a1efb9ee3b14bcded87674"
+        },
+        "SiliconYahaha-Website/film.en.vtt": {
+          "bytes": 1445,
+          "sha256": "cd5277f857419f5ad22184def4c3b413b9be325abda6b3ab640169f043a2174a"
+        },
+        "SiliconYahaha-Website/film.mp4": {
+          "bytes": 16935591,
+          "sha256": "60a878182ba1044e15c2f03a192903e700ef49b984053124b39005d3545a5a45"
+        },
+        "SiliconYahaha-Website/film.zh-CN.vtt": {
+          "bytes": 1450,
+          "sha256": "5b9d16db0070336b29e1c5018dc4545b71adf3b980b64842ad90c93a4ee1b858"
+        },
+        "SiliconYahaha-Website/rabbit-loop.mp4": {
+          "bytes": 1376360,
+          "sha256": "675741ae181d53486320d2c8c43304612c3f35a414ce997d004493d2b32cd70f"
+        },
+        "SiliconYahaha-Website/rabbit-loop.webm": {
+          "bytes": 2392678,
+          "sha256": "9e02ac8c005864ad688611f101a97ce9ad5e195476dcf06f04abab153727e380"
+        },
+        "SiliconYahaha-Website/rabbit-still.png": {
+          "bytes": 418820,
+          "sha256": "9c6ba355c9167db3053979083525f6d35ba286fa82f44ff8689e2c88625fd1ab"
+        },
+        "SiliconYahaha-Website/rabbit-still.webp": {
+          "bytes": 111310,
+          "sha256": "ebaf3fbc8286939b2cb3c9be76ad5650a445605af9e06bbcba4b3a2175050d3f"
+        }
+      }
+    },
+    {
+      "filename": "SiliconYahaha-Short.mp4",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Short.mp4",
+      "bytes": 24110996,
+      "sha256": "d36ca63710d75d2068be785bf1c15da8589299b8bbc7bf3903b1361830f8dba2"
+    },
+    {
+      "filename": "SiliconYahaha-Chapters.mp4",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Chapters.mp4",
+      "bytes": 65116623,
+      "sha256": "57e2c2022b19e370ab20a8211218d9b41127689712246f52d70e08a978389028"
+    },
+    {
+      "filename": "SiliconYahaha-Music.mp4",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Music.mp4",
+      "bytes": 63009434,
+      "sha256": "5f6eef43a3c7399a34b75487865d73061d3ee806d3ccf42fdd7e761cf38852d5"
+    },
+    {
+      "filename": "SiliconYahaha-Edit.zip",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Edit.zip",
+      "bytes": 109738602,
+      "sha256": "df3d54c49bbc9fe82eaee27a7b8b76cf479c770cc97a4fa3b26d99aefddd17fe"
+    },
+    {
+      "filename": "SiliconYahaha-Source.zip",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Source.zip",
+      "bytes": 444738182,
+      "sha256": "133d2ec9029eb4d28fa953bfdadddb6f86608667828635994a7b3419661acbac"
+    },
+    {
+      "filename": "SiliconYahaha-Delivery.zip",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Delivery.zip",
+      "bytes": 181945749,
+      "sha256": "7cd8d89c7f34b7aef5863d61360c7a3c1c3a6eb5eb3c6116915ba76df4223d9b"
+    },
+    {
+      "filename": "SiliconYahaha-Frames.jpg",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Frames.jpg",
+      "bytes": 1238816,
+      "sha256": "bce5a56820ddb17f77681eddc93518c728a6a9016da29dc8543e12033eea75b5"
+    },
+    {
+      "filename": "SiliconYahaha-Score.m4a",
+      "url": "https://github.com/wangsiyi7/siliconyahaha-film/releases/download/v1.0.1/SiliconYahaha-Score.m4a",
+      "bytes": 2393766,
+      "sha256": "6a2e7027b429149a14a75575f4816ecc53a4c181dc44d5af145a42181421b37f"
+    }
+  ]
+}

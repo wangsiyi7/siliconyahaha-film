@@ -56,11 +56,17 @@ def main():
         "paths", type=Path, nargs="+", help="Individual downloads or a full release directory"
     )
     args = parser.parse_args()
-    known = entries((ROOT / "release/SHA256SUMS.txt").read_text("utf-8"))
+    original = entries((ROOT / "release/SHA256SUMS.txt").read_text("utf-8"))
+    extra = entries((ROOT / "release/Homepage.sha256").read_text("utf-8"))
+    if set(extra) != {"SiliconYahaha-Homepage.zip"} or original.keys() & extra.keys():
+        raise ValueError("Unexpected homepage checksum record")
+    known = original | extra
     for item in args.paths:
         if item.is_dir():
             for name in known:
-                verify(item / name, known)
+                # Preserve support for complete downloads made before the supplement.
+                if name in original or (item / name).exists():
+                    verify(item / name, known)
         else:
             verify(item, known)
 

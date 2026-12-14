@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f5eb">
+  <meta name="description" content="从工作台到秦皇岛，跟着一只系红围巾的兔子去看海。《下一站，兔子洞》，一部为椒盐玉兔制作的 72 秒动画。">
+  <title>椒盐玉兔 · 下一站，兔子洞</title>
+  <link rel="icon" type="image/svg+xml" href="../images/rabbit.svg">
+  <style>
+    :root {color-scheme:light;--paper:#f8f5eb;--ink:#153c39;--line:#bfbfb0;--muted:#51625c;--accent:#a8381e}
+    * {box-sizing:border-box}
+    body {margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+    a {color:inherit;text-underline-offset:5px;text-decoration:none}
+    a:hover,a:focus-visible {color:var(--accent);text-decoration:underline}
+    :focus-visible {outline:3px solid var(--accent);outline-offset:4px}
+    a,button {touch-action:manipulation}
+    .page {width:min(1152px,90%);margin:auto}
+    header,nav,footer,.row,.brand,.play,.caption {display:flex;align-items:center}
+    header,footer,.row {justify-content:space-between}
+    header {min-height:clamp(74px,8vw,106px)}
+    nav {gap:clamp(17px,3vw,42px)}
+    nav a,footer a {display:inline-flex;align-items:center;min-height:44px}
+    nav a {font-size:15px}
+    .brand {gap:10px;font:800 24px/1.1 "Songti SC","SimSun",serif;letter-spacing:.04em}
+    .brand img {width:32px;height:auto}
+    h1 {margin:0;font:inherit}
+    .poster,.poster img {display:block;width:100%;height:auto}
+    .row {padding:clamp(18px,2.5vw,34px) 0;gap:18px}
+    .caption {gap:14px;color:var(--muted);font-size:clamp(14px,1.55vw,17px)}
+    .caption p {margin:0;text-wrap:pretty}
+    .play {background:var(--ink);color:var(--paper);padding:0 22px;min-height:54px;gap:14px;white-space:nowrap;justify-content:center;transition:background .16s}
+    .play:hover,.play:focus-visible,.poster:hover + .row .play {background:var(--accent);color:#fff;text-decoration:none}
+    .play svg {width:13px;height:16px;fill:currentColor}
+    time,.num {font:14px/1.3 ui-monospace,Consolas,monospace;font-variant-numeric:tabular-nums}
+    .play time {padding-left:14px;border-left:1px solid #ffffff68;color:#f6e9cd}
+    ol {display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);padding:0;margin:0;list-style:none}
+    .jump {display:flex;align-items:baseline;gap:15px;padding:20px 0}
+    li:last-child .jump {justify-content:flex-end}
+    li:nth-child(2) .jump,li:nth-child(3) .jump {justify-content:center}
+    .jump time {color:var(--accent)}
+    .jump b {font-weight:560}
+    footer {min-height:96px;gap:18px;color:var(--muted);font-size:13px;flex-wrap:wrap;padding-block:18px}
+    footer p {margin:0}
+    footer a {text-decoration:underline;text-decoration-color:var(--line)}
+    dialog {width:min(1220px,95vw);max-width:none;max-height:95dvh;overflow:auto;border:0;padding:0;color:white;background:#121d1a}
+    dialog::backdrop {background:rgb(6 19 17 / .92)}
+    body:has(dialog[open]) {overflow:hidden}
+    dialog header {min-height:54px;padding-inline:20px 8px;gap:14px;font-size:15px}
+    button {font:inherit;cursor:pointer;border:0;background:none;color:inherit;min-height:44px;padding-inline:14px}
+    dialog :focus-visible {outline:2px solid #ffe6ae;outline-offset:-4px}
+    video {display:block;width:100%;max-height:calc(94dvh - 56px);background:#080b0b;aspect-ratio:16/9}
+    #fallback {margin:0;padding:16px}
+    #fallback a {color:#ffe6ae;text-decoration:underline}
+    @media(max-width:750px) {
+      .row {flex-direction:column-reverse;align-items:stretch;gap:17px;padding-block:16px 22px}
+      .play {min-height:48px}
+      .play time {font-size:13px}
+      .caption {justify-content:center}
+      ol {grid-template-columns:repeat(2,1fr)}
+      li .jump,li:nth-child(n) .jump {justify-content:start;gap:10px;padding-block:14px;font-size:14px}
+      li:nth-child(even) .jump {justify-content:flex-end}
+      li:nth-child(-n+2) {border-bottom:1px dotted var(--line)}
+      .jump time {font-size:12px}
+      .brand {font-size:20px;gap:6px}
+      .brand img {width:24px}
+      header nav a {font-size:14px}
+      .poster {margin-inline:-5.56%;width:111.12%}
+      footer {font-size:12px;gap:4px;min-height:80px}
+    }
+    @media(max-width:480px) {
+      .poster {background:#f0e5cb;overflow:hidden}
+      .poster img {width:100%;height:auto}
+      .caption {justify-content:flex-start}
+      .caption p {line-height:1.85}
+    }
+    @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+    @media(forced-colors:active){.play,dialog,button{border:1px solid ButtonText}}
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="brand"><img src="../images/rabbit.svg" width="32" height="34" alt="">椒盐玉兔</div>
+      <nav aria-label="站点导航">
+        <a href="https://siliconyahaha.com/projects/">作品</a>
+        <a href="https://siliconyahaha.com/writing/">博客</a>
+      </nav>
+    </header>
+    <main>
+      <h1><a class="poster" href="../media/film.mp4" data-at="0" aria-label="播放《下一站，兔子洞》"><img src="../images/coastal-print.svg" alt="下一站，兔子洞 · Next Stop, Rabbit Hole" width="1600" height="548"></a></h1>
+      <div class="row">
+        <div class="caption"><p>点一下兔子，从工作台出发，去秦皇岛看海。</p></div>
+        <a class="play" href="../media/film.mp4" data-at="0"><svg aria-hidden="true" viewBox="0 0 13 16"><path d="M0 0L13 8 0 16Z"/></svg><strong>播放短片</strong><time datetime="PT72S">01:12</time></a>
+      </div>
+      <ol aria-label="从这一幕开始播放">
+        <li><a class="jump" href="../media/film.mp4#t=0" data-at="0"><time datetime="PT0S">00:00</time><b>工作台</b></a></li>
+        <li><a class="jump" href="../media/film.mp4#t=8" data-at="8"><time datetime="PT8S">00:08</time><b>一张车票</b></a></li>
+        <li><a class="jump" href="../media/film.mp4#t=18" data-at="18"><time datetime="PT18S">00:18</time><b>兔子阅读器</b></a></li>
+        <li><a class="jump" href="../media/film.mp4#t=58" data-at="58"><time datetime="PT58S">00:58</time><b>海边见</b></a></li>
+      </ol>
+    </main>
+    <footer>
+      <p>椒盐玉兔 &nbsp; / &nbsp; SiliconYahaha</p>
+      <a href="https://github.com/wangsiyi7/siliconyahaha-film">动画制作与源码</a>
+    </footer>
+  </div>
+  <dialog aria-labelledby="now">
+    <header><span id="now">下一站，兔子洞</span><button type="button" autofocus>关闭 ×</button></header>
+    <video controls playsinline preload="none" width="1280" height="720" aria-label="普通话版，含中英字幕" poster="../images/coast.webp">
+      <source src="../media/film.mp4" type="video/mp4">
+      <track kind="captions" src="../media/film.zh-CN.vtt" srclang="zh-CN" label="简体中文" default>
+      <track kind="subtitles" src="../media/film.en.vtt" srclang="en" label="English">
+      <track kind="chapters" src="../media/film.chapters.vtt" srclang="zh-CN" label="章节">
+    </video>
+    <p id="fallback" hidden>播放遇到问题，<a href="../media/film.mp4">直接打开 MP4</a></p>
+  </dialog>
+  <script>
+    (() => {
+      const dialog = document.querySelector('dialog');
+      if (typeof dialog.showModal !== 'function') return;
+      const player = dialog.querySelector('video');
+      const fallback = document.querySelector('#fallback');
+      let trigger;
+      let pendingTime = null;
+      let localCopy;
+      const source = player.querySelector('source');
+      function play() {
+        player.play().catch(reason => {
+          if (dialog.open && reason.name !== 'AbortError') error();
+        });
+      }
+      // On hosts without HTTP byte ranges the seekable window can stay at 0.
+      // Only a chapter jump needs a local copy. Normal playback stays streamed.
+      async function enableSeeking() {
+        if (localCopy) return;
+        localCopy = true;
+        player.pause();
+        try {
+          const response = await fetch(source.src);
+          if (!response.ok) throw new Error('Media unavailable');
+          player.src = URL.createObjectURL(await response.blob());
+          if (dialog.open) play();
+        } catch {
+          localCopy = false;
+          if (dialog.open) error();
+        }
+      }
+      function seekWhenReady() {
+        if (pendingTime === null || !dialog.open || !player.readyState) return;
+        const ranges = player.seekable;
+        if (pendingTime > 0 && (!ranges.length || ranges.end(ranges.length - 1) < pendingTime)) {
+          if (player.readyState >= 2 && /^https?:$/.test(location.protocol)) enableSeeking();
+          return;
+        }
+        const start = pendingTime;
+        pendingTime = null;
+        player.currentTime = start;
+      }
+      for (const type of ['loadedmetadata', 'canplay', 'progress', 'loadeddata', 'durationchange']) {
+        player.addEventListener(type, seekWhenReady);
+      }
+      function error() { fallback.hidden = false; }
+      for (const item of document.querySelectorAll('[data-at]')) {
+        item.addEventListener('click', event => {
+          if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+          event.preventDefault();
+          trigger = item;
+          fallback.hidden = true;
+          dialog.showModal();
+          pendingTime = Number(item.dataset.at);
+          play();
+          seekWhenReady();
+        });
+      }
+      player.addEventListener('error', error);
+      player.querySelector('source').addEventListener('error', error);
+      dialog.querySelector('button').addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', event => {
+        if (event.target === dialog) dialog.close();
+      });
+      dialog.addEventListener('close', () => {
+        pendingTime = null;
+        player.pause();
+        if (trigger) trigger.focus({preventScroll: true});
+      });
+    })();
+  </script>
+</body>
+</html>
